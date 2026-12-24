@@ -103,6 +103,15 @@
                 android:resource="@xml/widget_bluetooth_info" />
         </receiver>
 
+        <activity
+            android:name=".PopupConnectActivity"
+            android:label="BT Quick Popup"
+            android:theme="@style/Theme.BtPopupDialog"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:taskAffinity=""
+            android:launchMode="singleInstance" />
+
     </application>
 
 
